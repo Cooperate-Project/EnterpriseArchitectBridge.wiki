@@ -1,6 +1,7 @@
 Enterprise Architect supports various databases. The SQL scripts for initializing the databases can be found on a [separate page](http://www.sparxsystems.com/resources/corporate/index.html#sql_scripts). Hints for setting up the databases can be found in the [documentation](http://www.sparxsystems.com/enterprise_architect_user_guide/8.0/projects_and_teams/upsize_to_a_dbms_repository.html). Basically, you have to do the following steps
 * Import [SQL script](http://www.sparxsystems.com/resources/corporate/index.html#sql_scripts) that initializes the database schema
 * Setup ODBC connection ([MySQL example](http://www.sparxsystems.com/enterprise_architect_user_guide/8.0/projects_and_teams/setupmysqlodbcdriver.html))
+* Connect via ODBC ([MySQL example](http://www.sparxsystems.com/enterprise_architect_user_guide/8.0/projects_and_teams/connecttomysql.html))
 * Import the EABase.eap project
 
 ## EABase.eap
