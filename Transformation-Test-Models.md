@@ -31,3 +31,8 @@ Simple model with one package, one class and one interface to test realization a
 Abstract scenario with five classes and different kinds of associations between them.
 
 ![Simple Association Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/blob/transformation/transformation/de.cooperateproject.eabridge.transformation/model/SimpleAssociation/SimpleAssociation.PNG)
+
+### AdvancedAssociation
+This model uses different types of association and special features of associations like multiplicity.
+
+![Advanced Association Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/blob/transformation/transformation/de.cooperateproject.eabridge.transformation/model/AdvancedAssociation/AdvancedAssociation.PNG)
