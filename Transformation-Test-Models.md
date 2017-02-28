@@ -36,3 +36,8 @@ Abstract scenario with five classes and different kinds of associations between 
 This model uses different types of association and special features of associations like multiplicity.
 
 ![Advanced Association Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/blob/transformation/transformation/de.cooperateproject.eabridge.transformation/model/AdvancedAssociation/AdvancedAssociation.PNG)
+
+### Nested
+Abstract scenario with nested packages and classes.
+
+![Nested Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/raw/transformation/transformation/de.cooperateproject.eabridge.transformation/model/Nested/Nested.PNG)
