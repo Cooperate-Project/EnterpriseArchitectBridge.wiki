@@ -15,29 +15,29 @@ To create a new model with test cases, follow theses steps:
 ### People
 Simple package and class to test Attributes, Operations and operation parameters.
 
-![People Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/blob/transformation/transformation/de.cooperateproject.eabridge.transformation/model/People/People.PNG)
+![People Diagram](images/People.PNG)
 
 ### Vehicles
 Contains one package and several class to test generalization and inheritance.
 
-![Vehicles Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/blob/transformation/transformation/de.cooperateproject.eabridge.transformation/model/Vehicles/Vehicles.PNG)
+![Vehicles Diagram](images/Vehicles.PNG)
 
 ### Portable
 Simple model with one package, one class and one interface to test realization and implementation.
 
-![Portable Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/blob/transformation/transformation/de.cooperateproject.eabridge.transformation/model/Portable/Portable.PNG)
+![Portable Diagram](images/Portable.PNG)
 
 ### SimpleAssociation
 Abstract scenario with five classes and different kinds of associations between them.
 
-![Simple Association Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/blob/transformation/transformation/de.cooperateproject.eabridge.transformation/model/SimpleAssociation/SimpleAssociation.PNG)
+![Simple Association Diagram](images/SimpleAssociation.PNG)
 
 ### AdvancedAssociation
 This model uses different types of association and special features of associations like multiplicity.
 
-![Advanced Association Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/blob/transformation/transformation/de.cooperateproject.eabridge.transformation/model/AdvancedAssociation/AdvancedAssociation.PNG)
+![Advanced Association Diagram](images/AdvancedAssociation.PNG)
 
 ### Nested
 Abstract scenario with nested packages and classes.
 
-![Nested Diagram](https://github.com/Cooperate-Project/EnterpriseArchitectBridge/raw/transformation/transformation/de.cooperateproject.eabridge.transformation/model/Nested/Nested.PNG)
+![Nested Diagram](images/Nested.PNG)
