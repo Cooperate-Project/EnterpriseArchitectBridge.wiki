@@ -33,18 +33,22 @@ Contains one package and several class to test generalization and inheritance.
 Simple model with one package, one class and one interface to test realization and implementation.
 
 ![Portable Diagram](images/Portable.PNG)
+![Portable Diagram EA](images/PortableEA.PNG)
 
 ### SimpleAssociation
 Abstract scenario with five classes and different kinds of associations between them.
 
 ![Simple Association Diagram](images/SimpleAssociation.PNG)
+![Simple Association Diagram EA](images/SimpleAssociation.PNG)
 
 ### AdvancedAssociation
 This model uses different types of association and special features of associations like multiplicity.
 
 ![Advanced Association Diagram](images/AdvancedAssociation.PNG)
+![Advanced Association Diagram EA](images/AdvancedAssociationEA.PNG)
 
 ### Nested
 Abstract scenario with nested packages and classes.
 
 ![Nested Diagram](images/Nested.PNG)
+![Nested Diagram EA](images/NestedEA.PNG)
