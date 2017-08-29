@@ -39,7 +39,7 @@ Simple model with one package, one class and one interface to test realization a
 Abstract scenario with five classes and different kinds of associations between them.
 
 ![Simple Association Diagram](images/SimpleAssociation.PNG)
-![Simple Association Diagram EA](images/SimpleAssociationEA.PNG)
+![Simple Association Diagram EA](images/EASimpleAssociation.PNG)
 
 ### AdvancedAssociation
 This model uses different types of association and special features of associations like multiplicity.
